@@ -71,7 +71,7 @@ small, checked packaging patch described below. Packages come from four places:
 | `herdr` | 0.9.5-1 | Terminal workspace manager for AI coding agents |
 | `hermes-desktop` | 2026.9.7-5 | Native desktop shell for Hermes Agent |
 | `hypa-ttfx-bin` | 0.3.3-1 | Hypa terminal text effects |
-| `hyprland-preview-share-picker` | 0.3.0.r3.g07602ef-1 | Share picker with window/monitor previews |
+| `hyprland-preview-share-picker` | 0.3.0.r3.g07602ef-2 | Share picker with window/monitor previews |
 | `libva-v4l2_request-avd` | 1.3.r11.r164.g5b5046c-1 | VA-API driver so applications can reach the Apple Video Decoder |
 | `localsend` | 1.19.0-1 | Cross-platform AirDrop alternative |
 | `mise-bin` | 2026.11.14-1 | Dev tools, env vars, task runner |
@@ -82,7 +82,7 @@ small, checked packaging patch described below. Packages come from four places:
 | `omarchy` | 4.0.3rc4-3 | Omarchy Mac scripts and desktop runtime |
 | `omarchy-mac-keyring` | 20260914-2 | Omarchy Mac public signing certificate and trust policy |
 | `omarchy-emacs` | 1.10.1-1 | Emacs theme/font syncing for Omarchy |
-| `omarchy-nvim` | 2026.9.21-5 | Pre-built LazyVim configuration |
+| `omarchy-nvim` | 2026.9.21-6 | Pre-built LazyVim configuration |
 | `omarchy-settings` | 4.0.3rc4-3 | Apple Silicon system and user defaults |
 | `omarchy-steam-fex` | 1.0.0-1 | Steam launcher for the Asahi muvm/FEX stack |
 | `omarchy-webapp-theme` | 0.3.9-1 | Theme Slack, Discord, GitHub et al. to match Omarchy |
