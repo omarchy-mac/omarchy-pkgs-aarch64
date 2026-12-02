@@ -49,13 +49,13 @@ small, checked packaging patch described below. Packages come from four places:
 | Package | Version | Provides |
 |---------|---------|----------|
 | `1password` | 8.12.48-1 | Password manager |
-| `1password-cli` | 2.42.0-1 | 1Password CLI |
+| `1password-cli` | 2.43.0-1 | 1Password CLI |
 | `aether` | 4.33.0-1 | Wallpaper-driven desktop theming |
 | `aspnet-runtime-bin` | 11.0.0.sdk100-1 | ASP.NET Core runtime |
 | `aspnet-targeting-pack-bin` | 11.0.0.sdk100-1 | ASP.NET Core targeting pack |
 | `avd-fw` | 0.1-1 | Apple Video Decoder firmware — H.264/HEVC/VP9 hardware decode |
 | `brave-origin-bin` | 1:1.100.59-1 | Minimalist browser from the Brave team |
-| `cliamp` | 2.4.1-1 | Retro terminal music player |
+| `cliamp` | 2.5.0-1 | Retro terminal music player |
 | `cursor-bin` | 3.20.17-1 | Cursor editor (vendor linux-arm64 AppImage) |
 | `dotnet-host-bin` | 11.0.0.sdk100-1 | .NET CLI driver |
 | `dotnet-runtime-2.1` | 2.1.30.sdk818-1 | .NET Core 2.1 runtime |
@@ -73,8 +73,8 @@ small, checked packaging patch described below. Packages come from four places:
 | `hypa-ttfx-bin` | 0.3.3-1 | Hypa terminal text effects |
 | `hyprland-preview-share-picker` | 0.3.0.r3.g07602ef-2 | Share picker with window/monitor previews |
 | `libva-v4l2_request-avd` | 1.3.r11.r164.g5b5046c-1 | VA-API driver so applications can reach the Apple Video Decoder |
-| `localsend` | 1.19.0-1 | Cross-platform AirDrop alternative |
-| `mise-bin` | 2026.11.15-1 | Dev tools, env vars, task runner |
+| `localsend` | 1.19.0-2 | Cross-platform AirDrop alternative |
+| `mise-bin` | 2026.12.0-1 | Dev tools, env vars, task runner |
 | `obs-studio` | 32.2.2-1 | Video recording and live streaming (no browser source) |
 | `obsidian-appimage` | 1.15.0-1 | Markdown knowledge base (AppImage) |
 | `omacalc` | 0.4.2-1 | Calculator — bound to `SUPER + CTRL + Q` |
