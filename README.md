@@ -74,7 +74,7 @@ small, checked packaging patch described below. Packages come from four places:
 | `hyprland-preview-share-picker` | 0.3.1.r3.g90ee200-1 | Share picker with window/monitor previews |
 | `libva-v4l2_request-avd` | 1.3.r11.r164.g5b5046c-1 | VA-API driver so applications can reach the Apple Video Decoder |
 | `localsend` | 1.19.0-2 | Cross-platform AirDrop alternative |
-| `mise-bin` | 2026.12.2-1 | Dev tools, env vars, task runner |
+| `mise-bin` | 2026.12.3-1 | Dev tools, env vars, task runner |
 | `obs-studio` | 32.2.2-1 | Video recording and live streaming (no browser source) |
 | `obsidian-appimage` | 1.15.0-1 | Markdown knowledge base (AppImage) |
 | `omacalc` | 0.4.2-1 | Calculator — bound to `SUPER + CTRL + Q` |
@@ -95,7 +95,7 @@ small, checked packaging patch described below. Packages come from four places:
 | `ttfx` | 0.5.1-2 | Terminal text effects, static binary |
 | `tzupdate` | 3.1.0-1 | Set timezone from IP geolocation |
 | `ufw-docker` | 251123-1 | Fix the Docker/UFW security flaw |
-| `vi` | 1:070224-9 | Original ex/vi text editor |
+| `vi` | 1:070224-10 | Original ex/vi text editor |
 | `voxtype-bin` | 1.3.2-1 | Push-to-talk dictation |
 | `xdg-terminal-exec` | 0.14.3-1 | Launch desktop apps with `Terminal=true` |
 | `yaru-icon-theme` | 26.04.5.1ubuntu-1 | Yaru default Ubuntu icon theme |
