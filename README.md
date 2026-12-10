@@ -54,7 +54,7 @@ small, checked packaging patch described below. Packages come from four places:
 | `aspnet-runtime-bin` | 11.0.0.sdk100-1 | ASP.NET Core runtime |
 | `aspnet-targeting-pack-bin` | 11.0.0.sdk100-1 | ASP.NET Core targeting pack |
 | `avd-fw` | 0.1-1 | Apple Video Decoder firmware — H.264/HEVC/VP9 hardware decode |
-| `brave-origin-bin` | 1:1.100.62-1 | Minimalist browser from the Brave team |
+| `brave-origin-bin` | 1:1.101.63-1 | Minimalist browser from the Brave team |
 | `cliamp` | 2.5.0-1 | Retro terminal music player |
 | `cursor-bin` | 3.20.17-1 | Cursor editor (vendor linux-arm64 AppImage) |
 | `dotnet-host-bin` | 11.0.0.sdk100-1 | .NET CLI driver |
@@ -90,7 +90,7 @@ small, checked packaging patch described below. Packages come from four places:
 | `omazed` | 2.3.0-1 | Live Omarchy theme sync for Zed |
 | `openai-codex-desktop` | 26.1204.51411-1 | ChatGPT desktop app with Codex |
 | `pinta` | 3.1.2-1 | Simple image editor |
-| `tensaku` | 0.29.2-1 | Screenshot annotation for Wayland |
+| `tensaku` | 0.30.0-1 | Screenshot annotation for Wayland |
 | `ttf-ia-writer` | 20181225-1 | iA Writer font subset |
 | `ttfx` | 0.5.1-2 | Terminal text effects, static binary |
 | `tzupdate` | 3.1.0-1 | Set timezone from IP geolocation |
