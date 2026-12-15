@@ -50,12 +50,12 @@ small, checked packaging patch described below. Packages come from four places:
 |---------|---------|----------|
 | `1password` | 8.12.48-1 | Password manager |
 | `1password-cli` | 2.43.0-1 | 1Password CLI |
-| `aether` | 5.0.0-1 | Wallpaper-driven desktop theming |
+| `aether` | 5.0.2-1 | Wallpaper-driven desktop theming |
 | `aspnet-runtime-bin` | 11.0.1.sdk101-1 | ASP.NET Core runtime |
 | `aspnet-targeting-pack-bin` | 11.0.1.sdk101-1 | ASP.NET Core targeting pack |
 | `avd-fw` | 0.1-1 | Apple Video Decoder firmware — H.264/HEVC/VP9 hardware decode |
 | `brave-origin-bin` | 1:1.101.63-1 | Minimalist browser from the Brave team |
-| `cliamp` | 2.5.0-1 | Retro terminal music player |
+| `cliamp` | 3.0.2-1 | Retro terminal music player |
 | `cursor-bin` | 3.20.17-1 | Cursor editor (vendor linux-arm64 AppImage) |
 | `dotnet-host-bin` | 11.0.1.sdk101-1 | .NET CLI driver |
 | `dotnet-runtime-2.1` | 2.1.30.sdk818-1 | .NET Core 2.1 runtime |
@@ -85,10 +85,10 @@ small, checked packaging patch described below. Packages come from four places:
 | `omarchy-nvim` | 2026.9.21-6 | Pre-built LazyVim configuration |
 | `omarchy-settings` | 4.0.3rc4-3 | Apple Silicon system and user defaults |
 | `omarchy-steam-fex` | 1.0.0-1 | Steam launcher for the Asahi muvm/FEX stack |
-| `omarchy-webapp-theme` | 0.3.10-1 | Theme Slack, Discord, GitHub et al. to match Omarchy |
+| `omarchy-webapp-theme` | 0.3.11-1 | Theme Slack, Discord, GitHub et al. to match Omarchy |
 | `omawrite` | 0.7.9-1 | Markdown writing app — bound to `SUPER + SHIFT + W` |
 | `omazed` | 2.3.0-1 | Live Omarchy theme sync for Zed |
-| `openai-codex-desktop` | 26.1209.41427-1 | ChatGPT desktop app with Codex |
+| `openai-codex-desktop` | 26.1212.32238-1 | ChatGPT desktop app with Codex |
 | `pinta` | 3.1.2-1 | Simple image editor |
 | `tensaku` | 0.30.0-1 | Screenshot annotation for Wayland |
 | `ttf-ia-writer` | 20181225-1 | iA Writer font subset |
