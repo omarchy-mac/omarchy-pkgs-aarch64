@@ -49,7 +49,7 @@ small, checked packaging patch described below. Packages come from four places:
 | Package | Version | Provides |
 |---------|---------|----------|
 | `1password` | 8.12.50-1 | Password manager |
-| `1password-cli` | 2.43.0-1 | 1Password CLI |
+| `1password-cli` | 2.44.0-1 | 1Password CLI |
 | `aether` | 5.1.0-1 | Wallpaper-driven desktop theming |
 | `aspnet-runtime-bin` | 11.0.1.sdk101-1 | ASP.NET Core runtime |
 | `aspnet-targeting-pack-bin` | 11.0.1.sdk101-1 | ASP.NET Core targeting pack |
@@ -88,7 +88,7 @@ small, checked packaging patch described below. Packages come from four places:
 | `omarchy-webapp-theme` | 0.3.11-1 | Theme Slack, Discord, GitHub et al. to match Omarchy |
 | `omawrite` | 0.7.9-1 | Markdown writing app — bound to `SUPER + SHIFT + W` |
 | `omazed` | 2.3.0-1 | Live Omarchy theme sync for Zed |
-| `openai-codex-desktop` | 26.1212.42035-1 | ChatGPT desktop app with Codex |
+| `openai-codex-desktop` | 26.1215.22330-1 | ChatGPT desktop app with Codex |
 | `pinta` | 3.1.2-1 | Simple image editor |
 | `tensaku` | 0.30.0-1 | Screenshot annotation for Wayland |
 | `ttf-ia-writer` | 20181225-1 | iA Writer font subset |
